@@ -70,6 +70,10 @@ sh site-review/headers.sh https://example.com
 
 See [site-review/README.md](site-review/README.md).
 
+## Contributing
+
+Issues and pull requests are welcome; see [`CONTRIBUTING.md`](CONTRIBUTING.md). Security problems: see [`SECURITY.md`](SECURITY.md). Changes: [`CHANGELOG.md`](CHANGELOG.md).
+
 ## License
 
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
