@@ -1,0 +1,16 @@
+{
+  "name": "wp-bridge",
+  "version": "0.1.0",
+  "description": "Let Claude Code work on WordPress sites over the REST API without sharing admin passwords",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "wp-bridge": "bin/wp-bridge"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
