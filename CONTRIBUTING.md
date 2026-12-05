@@ -2,6 +2,8 @@
 
 Thanks for your interest in WP Tools for Claude Code. Bug reports, fixes and new ideas are welcome.
 
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Before you open a pull request
 
 - Open an issue first for anything bigger than a small fix, so we can agree on the approach.
